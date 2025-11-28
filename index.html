@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Comprovante de Compra</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #e8f5e9; /* verde bem claro */
+            margin: 0;
+            padding: 0;
+            color: #333;
+        }
+
+        header {
+            background-color: #66bb6a; /* verde médio */
+            color: white;
+            padding: 20px;
+            text-align: center;
+            font-size: 26px;
+            font-weight: bold;
+        }
+
+        .container {
+            width: 90%;
+            max-width: 700px;
+            margin: 30px auto;
+            background: #f5f5f5; /* cinza claro */
+            padding: 25px;
+            border-radius: 20px;
+            box-shadow: 0 3px 10px rgba(0,0,0,0.15);
+        }
+
+        .produto-box {
+            display: flex;
+            gap: 20px;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+
+        .produto-box img {
+            width: 180px;
+            border-radius: 15px;
+        }
+
+        .produto-info h2 {
+            margin: 0;
+            font-size: 22px;
+            color: #2e7d32;
+            font-weight: bold;
+        }
+
+        .mensagem {
+            margin-top: 25px;
+            background: #c8e6c9; 
+            padding: 18px;
+            border-left: 6px solid #43a047;
+            border-radius: 10px;
+            font-size: 18px;
+        }
+
+        .mensagem strong {
+            color: #1b5e20;
+        }
+
+        footer {
+            text-align: center;
+            padding: 18px;
+            margin-top: 40px;
+            background-color: #cfd8dc; /* cinza mais forte */
+            color: #333;
+            font-size: 14px;
+        }
+
+        @media (max-width: 600px) {
+            .produto-box {
+                text-align: center;
+                justify-content: center;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    Comprovante de Compra
+</header>
+
+<div class="container">
+
+    <div class="produto-box">
+        <img src="secador1.jpg" alt="Produto Comprado">
+
+        <div class="produto-info">
+            <h2>Mini Jet Fan Vento Ultra Forte</h2>
+            <p><strong>Status:</strong> Compra confirmada</p>
+        </div>
+    </div>
+
+    <div class="mensagem">
+        <strong>✔ Compra realizada com sucesso!</strong><br>
+        Obrigado por comprar conosco.  
+        Aguarde o código de rastreio para acompanhar seu pacote em tempo real.
+    </div>
+
+</div>
+
+<footer>
+    © 2025 Clarinha Imports – Todos os direitos reservados.
+</footer>
+
+</body>
+</html>
